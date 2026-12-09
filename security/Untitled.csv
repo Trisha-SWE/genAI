@@ -1,0 +1,19 @@
+ID,Source,Req. Timestamp,Method,URL,Code,Reason,RTT,Size Resp. Body,Highest Alert,Note,Tags
+1,Proxy,Sat Nov 14 13:48:31 BDT 2026,GET,https://demowebshop.tricentis.com/,200,OK,1107,34921,Medium,false,"Form, Script, SetCookie, Comment"
+3,Proxy,Sat Nov 14 13:48:32 BDT 2026,GET,https://demowebshop.tricentis.com/Themes/DefaultClean/Content/styles.css,200,OK,671,93509,Low,false,"Password, Comment"
+7,Proxy,Sat Nov 14 13:48:33 BDT 2026,GET,https://demowebshop.tricentis.com/Scripts/jquery.validate.min.js,200,OK,183,21877,High,false,"Password, Hidden, Upload, Comment"
+8,Proxy,Sat Nov 14 13:48:32 BDT 2026,GET,https://demowebshop.tricentis.com/Plugins/Widgets.NivoSlider/Content/nivoslider/nivo-slider.css,200,OK,851,2077,,false,
+9,Proxy,Sat Nov 14 13:48:32 BDT 2026,GET,https://demowebshop.tricentis.com/Plugins/Widgets.NivoSlider/Content/nivoslider/themes/default/default.css,200,OK,848,2111,,false,
+17,Proxy,Sat Nov 14 13:48:32 BDT 2026,GET,https://demowebshop.tricentis.com/Themes/DefaultClean/Content/responsive.css,200,OK,1177,25256,Low,false,"Password, Comment"
+18,Proxy,Sat Nov 14 13:48:33 BDT 2026,GET,https://demowebshop.tricentis.com/Scripts/jquery-migrate-1.2.1.min.js,200,OK,311,7200,,false,
+19,Proxy,Sat Nov 14 13:48:33 BDT 2026,GET,https://demowebshop.tricentis.com/Scripts/jquery.validate.unobtrusive.min.js,200,OK,301,5700,,false,
+20,Proxy,Sat Nov 14 13:48:32 BDT 2026,GET,https://demowebshop.tricentis.com/Content/jquery-ui-themes/smoothness/jquery-ui-1.10.3.custom.min.css,200,OK,1161,27019,,false,
+26,Proxy,Sat Nov 14 13:48:33 BDT 2026,GET,https://demowebshop.tricentis.com/Scripts/public.common.js,200,OK,404,3120,,false,
+28,Proxy,Sat Nov 14 13:48:32 BDT 2026,GET,https://demowebshop.tricentis.com/Scripts/jquery-1.10.2.min.js,200,OK,1580,94163,Medium,false,Comment
+27,Proxy,Sat Nov 14 13:48:33 BDT 2026,GET,https://demowebshop.tricentis.com/Scripts/public.ajaxcart.js,200,OK,403,3575,Informational,false,Comment
+29,Proxy,Sat Nov 14 13:48:33 BDT 2026,GET,https://demowebshop.tricentis.com/Plugins/Widgets.NivoSlider/Scripts/jquery.nivo.slider.js,200,OK,406,29529,,false,
+36,Proxy,Sat Nov 14 13:48:33 BDT 2026,GET,https://demowebshop.tricentis.com/Scripts/jquery-ui-1.10.3.custom.min.js,200,OK,1730,228144,Medium,false,Comment
+49,Proxy,Sat Nov 14 13:48:35 BDT 2026,GET,https://ssl.google-analytics.com/ga.js,200,OK,871,46274,Low,false,
+51,Proxy,Sat Nov 14 13:48:35 BDT 2026,GET,https://content-autofill.googleapis.com/v1/pages/ChRDaHJvbWUvMTU3LjAuODEwMy41MRIuCTY6jdivvuiKEg8NE-6DDioICAAQAxgBIAYhbc4ueHoumu4pbc4ueHoumu4yAA==?alt=proto,200,OK,942,16,Low,false,
+58,Proxy,Sat Nov 14 13:48:36 BDT 2026,GET,https://content-autofill.googleapis.com/v1/pages/ChRDaHJvbWUvMTU3LjAuODEwMy41MRIuCTY6jdivvuiKEg8NE-6DDioICAAQAxgBIAYhbc4ueHoumu4pbc4ueHoumu4yAA==?alt=proto,200,OK,762,16,,false,
+63,Proxy,Sat Nov 14 13:49:32 BDT 2026,POST,https://clientservices.googleapis.com/uma/v2,200,OK,464,2,Low,false,
